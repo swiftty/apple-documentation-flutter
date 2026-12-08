@@ -59,7 +59,7 @@ dev_dependencies:
   freezed: # used by riverpod internally. so, follows that version.
   build_runner: 2.16.2
   json_serializable: 6.15.2
-  mockito: 5.8.1
+  mockito: 5.9.0
   riverpod_generator: 4.0.10
 
 # For information on the generic Dart part of this file, see the
